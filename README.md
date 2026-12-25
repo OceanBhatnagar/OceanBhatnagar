@@ -28,8 +28,11 @@
 ---
 
 <a id="about-me"></a>
+<a id="engineering-stack--architecture"></a>
+<a id="featured-projects"></a>
+<a id="technical-stack"></a>
 <div align="center">
-  <img src="assets/hero_about_pcb.svg" width="100%" alt="About Me — Ocean Bhatnagar: Embedded systems from hardware to firmware, bare-metal STM32, FreeRTOS, Altium PCB design, ESP32/ESP-IDF, IoT, B.Tech in Industrial Internet of Things" />
+  <img src="assets/profile_watermarked.svg" width="100%" alt="Ocean Bhatnagar — About Me, Engineering Stack & Architecture, Featured Projects, and Technical Stack over a single central animated 360-degree PCB microchip watermark" />
 </div>
 
 ---
@@ -39,96 +42,6 @@
 <div align="center">
   <img src="assets/projects_collage.jpg" width="88%" alt="Embedded Systems, PCB Design, and Prototypes Showcase Collage (16 Projects)" />
 </div>
-
----
-
-## Engineering Stack & Architecture
-
-<div align="center">
-  <img src="assets/architecture.svg" width="100%" alt="Engineering Stack & Architecture — Hardware & PCB, Firmware & RTOS, Protocols & Telemetry" />
-</div>
-
----
-
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/OceanBhatnagar/ARM-Cortex-M4-Round-Robin-Task-Scheduler">ARM Cortex-M4 Round-Robin Task Scheduler</a></h3>
-      <p><code>STM32F410RB</code> • <code>Bare-Metal C &amp; Inline ASM</code></p>
-      <ul>
-        <li>Custom preemptive kernel using <code>SysTick</code>, <code>PendSV</code>, and dual <code>MSP</code>/<code>PSP</code> stack pointers.</li>
-        <li>HAL timekeeping routed to <code>TIM6</code> for dedicated tick accounting and isolated per-task SRAM stacks.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/OceanBhatnagar/STM32-FreeRTOS-Based-Real-Time-Environmental-Monitoring-System-with-TFT-LCD-Dashboard">STM32 FreeRTOS Environmental Monitor</a></h3>
-      <p><code>STM32F410RB</code> • <code>FreeRTOS</code> • <code>ILI9488 320×480</code></p>
-      <ul>
-        <li>Integrates DHT11, BMP280, MQ135 &amp; RTC with mutex-synchronized custom I2C/SPI/GPIO BSP drivers.</li>
-        <li>Flicker-free ILI9488 TFT LCD dashboard with optimized partial UI redraws.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/OceanBhatnagar/STM32-IMU-Driven-Adaptive-Lighting-Controller">IMU-Driven Adaptive Lighting Controller</a></h3>
-      <p><code>STM32F410RB</code> • <code>FreeRTOS</code> • <code>MPU6050</code> • <code>Kalman</code></p>
-      <ul>
-        <li>Custom I2C driver + 1D Kalman filter validated live in STM32CubeMonitor.</li>
-        <li>FreeRTOS Task Notifications driving dual-channel TIM5 PWM brightness.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/OceanBhatnagar/STM32F4_PCB_DESIGN">STM32F4 Custom 4-Layer PCB Design</a></h3>
-      <p><code>Altium Designer</code> • <code>STM32F411CEU6</code> • <code>4-Layer</code></p>
-      <ul>
-        <li>Custom dev board with integrated MPU6050, BMP280, Micro-USB, and Tag-Connect SWD.</li>
-        <li>Pinout verified in STM32CubeIDE with schematic, layout, routing &amp; 3D checks.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/OceanBhatnagar/Real-Time-Human-Hand-Digital-Twin">Real-Time Human Hand Digital Twin</a></h3>
-      <p><code>ESP32</code> • <code>MQTT 50 Hz</code> • <code>MATLAB 15-DoF</code></p>
-      <ul>
-        <li>Streams 4 flex sensors + MPU6050 orientation over Wi-Fi/MQTT at 50 Hz.</li>
-        <li>Drives a 15-DoF <code>rigidBodyTree</code> model with 24 demonstrations across 8 gestures.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/OceanBhatnagar/THRUST_STAND_PCB_DESIGN">Thrust Stand Carrier PCB Design</a></h3>
-      <p><code>Altium Designer</code> • <code>ESP32-DEVKITC-32E</code></p>
-      <ul>
-        <li>Interfaces HX711, TCRT5000 RPM, ACS758 current, MAX6675 temp, ESC PWM, OLED &amp; microSD.</li>
-        <li>Integrated step-down power regulation to 3.3 V with signal conditioning headers.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><a href="https://github.com/OceanBhatnagar/RealTime-Parcel-Tracking-System">IoT Real-Time Parcel Tracking System</a></h3>
-      <p><code>SIH 2024 Grand Finale</code> • <code>ESP32</code> • <code>RFID</code> • <code>GPS</code> • <code>Firebase</code></p>
-      <ul>
-        <li>Combines RFID tagging, GPS localization, and weather sensing for live parcel analytics with Firebase Realtime Database sync.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-## Technical Stack
-
-| Domain | Technologies & Tools |
-| :--- | :--- |
-| **Languages** | ![Embedded C](https://img.shields.io/badge/Embedded_C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![ARM Assembly](https://img.shields.io/badge/ARM_Assembly-0091BD?style=flat-square&logo=arm&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white) |
-| **MCU & RTOS Platforms** | ![STM32](https://img.shields.io/badge/STM32_Cortex--M4-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32_%2F_ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white) ![Arduino](https://img.shields.io/badge/ATmega328P_%2F_Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-2E8B57?style=flat-square) |
-| **Developer Tools** | `STM32CubeIDE` · `ESP-IDF` · `Altium Designer` · `Segger SystemView` · `STM32CubeMonitor` · `Arduino IDE` · `Saleae Logic 2` · `Git` |
-| **Protocols & Interfaces** | `SPI` · `I2C` · `UART` · `QSPI` · `RS485` · `Modbus RTU` · `TCP/IP` · `MQTT` · `BLE` · `GSM` · `PWM` · `SWD` |
-| **Hardware & Lab Skills** | `Multi-Layer PCB Layout` · `Schematic Capture` · `Logic Analyzer` · `Oscilloscope` · `Soldering & Rework` · `Multimeter` · `Logic-Level Shifting` |
 
 ---
 
