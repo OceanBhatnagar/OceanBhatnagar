@@ -23,6 +23,10 @@
 [All Repositories](#complete-project-index-20-repositories) •
 [Connect](#connect)
 
+<br/>
+
+<img src="assets/pcb_watermark.svg" width="100%" alt="Animated 360-Degree PCB Microchip Routing" />
+
 </div>
 
 ---
