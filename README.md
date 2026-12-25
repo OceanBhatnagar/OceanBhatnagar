@@ -41,79 +41,79 @@ I design and build **embedded systems from hardware to firmware** — custom PCB
 
 ## Engineering Stack & Architecture
 
-```mermaid
-flowchart LR
-    subgraph HW["Hardware & PCB Layer"]
-        PCB["Altium Designer\n2-Layer & 4-Layer PCBs"]
-        SENS["Sensors & Actuators\nIMU • Baro • Flex • RFID • Gas"]
-        DBG["Bring-Up & Debug\nOscilloscope • Logic Analyzer • SWD"]
-    end
-
-    subgraph FW["Firmware & RTOS Layer"]
-        BM["Bare-Metal Drivers\nC • Inline ASM • Registers"]
-        RTOS["RTOS & Scheduling\nFreeRTOS • Custom PendSV Kernel"]
-        DSP["Control & Fusion\nKalman Filter • PWM • BSP"]
-    end
-
-    subgraph COM["Protocols & Telemetry"]
-        BUS["On-Board Buses\nSPI • I2C • UART • QSPI"]
-        IND["Field & Wireless\nRS485 • Modbus • BLE • GSM"]
-        NET["Cloud & Visualization\nMQTT • TCP/IP • TFT/OLED • MATLAB"]
-    end
-
-    PCB --> BM
-    SENS --> BUS
-    BUS --> RTOS
-    BM --> RTOS
-    RTOS --> DSP
-    DSP --> IND
-    IND --> NET
-    DBG -. "Timing & Signal Verification" .-> BUS
-```
+<div align="center">
+  <img src="assets/architecture.svg" width="100%" alt="Engineering Stack & Architecture — Hardware & PCB, Firmware & RTOS, Protocols & Telemetry" />
+</div>
 
 ---
 
 ## Featured Projects
 
-### 1. [ARM Cortex-M4 Preemptive Round-Robin Task Scheduler](https://github.com/OceanBhatnagar/ARM-Cortex-M4-Round-Robin-Task-Scheduler)
-> **Bare-Metal RTOS Kernel from Scratch** · `STM32F410RB` · `Embedded C` · `Inline ARM Assembly` · `STM32CubeIDE`
-- Built a preemptive round-robin scheduler without FreeRTOS or CMSIS-RTOS using **`SysTick`**, **`PendSV`**, and dual **`MSP`/`PSP`** stack pointers.
-- Re-routed STM32 HAL timekeeping to `TIM6` so `SysTick` stays dedicated to tick accounting, task blocking/unblocking, and deterministic context switching.
-- Designed manual stack-frame initialization, round-robin ready-queue rotation, and isolated per-task SRAM stacks.
-
-### 2. [STM32 FreeRTOS Environmental Monitoring System](https://github.com/OceanBhatnagar/STM32-FreeRTOS-Based-Real-Time-Environmental-Monitoring-System-with-TFT-LCD-Dashboard)
-> **Multitask Sensor Acquisition & TFT Dashboard** · `STM32F410RB` · `FreeRTOS` · `ILI9488 320×480 SPI`
-- Integrates **DHT11**, **BMP280**, **MQ135**, and **internal RTC** inside a CMSIS-V2 FreeRTOS architecture running at `84 MHz`.
-- Implemented custom **I2C/SPI/GPIO BSP drivers** with **mutex synchronization** for concurrent, race-free sensor access.
-- Built a flicker-free **320×480 ILI9488 TFT LCD dashboard** with optimized partial UI redraws and structured telemetry cards.
-
-### 3. [STM32 IMU-Driven Adaptive Lighting Controller](https://github.com/OceanBhatnagar/STM32-IMU-Driven-Adaptive-Lighting-Controller)
-> **Sensor Fusion & Deterministic PWM Control** · `STM32F410RB` · `FreeRTOS` · `MPU6050` · `Kalman Filter`
-- Implemented custom I2C drivers for **MPU6050** with interrupt-driven sampling and a **1D Kalman filter** to estimate clean roll angle from noisy accel/gyro signals.
-- Validated filter response and real-time variables live using **STM32CubeMonitor**.
-- Uses **FreeRTOS Task Notifications** for low-overhead wakeups driving dual-channel **TIM5 PWM** adaptive LED brightness.
-
-### 4. [STM32F4 Custom 4-Layer PCB Design](https://github.com/OceanBhatnagar/STM32F4_PCB_DESIGN)
-> **Custom MCU Development Board** · `Altium Designer` · `STM32F411CEU6` · `4-Layer Stackup`
-- Designed a compact **4-layer STM32F411CEU6** development board from schematic capture to routed layout and 3D verification.
-- Integrates onboard **MPU6050 IMU**, **BMP280 barometer**, **Micro-USB**, power regulation, and **Tag-Connect SWD** debug footprint.
-- Verified MCU pinout constraints and alternate functions directly in **STM32CubeIDE**.
-
-### 5. [Real-Time Human Hand Digital Twin](https://github.com/OceanBhatnagar/Real-Time-Human-Hand-Digital-Twin)
-> **Wearable Telemetry + 3D Kinematic Simulation** · `ESP32` · `MQTT (50 Hz)` · `MATLAB`
-- Streams live finger flexion (4 flex sensors) and wrist orientation (**MPU6050**) over Wi-Fi/MQTT at **50 Hz**.
-- Drives a **15-DoF `rigidBodyTree`** 3D hand model in MATLAB with real-time filtering and WebSocket/MQTT compatibility.
-- Includes synthetic sensor simulation and **24 gesture demonstrations across 8 actions** for imitation-learning experiments.
-
-### 6. [Thrust Stand Carrier PCB Design](https://github.com/OceanBhatnagar/THRUST_STAND_PCB_DESIGN)
-> **Propulsion Test Stand Hardware** · `Altium Designer` · `ESP32-DEVKITC-32E` · `Multi-Sensor Carrier`
-- Carrier board interfacing **HX711** (thrust/load cell), **TCRT5000** (optical RPM), **ACS758** (current), **MAX6675** (temperature), and battery voltage divider.
-- Includes **ESC PWM output**, local **SSD1306 OLED** telemetry header, **microSD logging**, and onboard step-down regulation to `3.3 V`.
-
-### 7. [IoT Real-Time Parcel Tracking System](https://github.com/OceanBhatnagar/RealTime-Parcel-Tracking-System)
-> **Smart India Hackathon 2024 Grand Finale (Hardware Edition)** · `ESP32` · `RFID` · `GPS` · `Firebase`
-- End-to-end hardware logistics tracker combining **RFID tagging**, **GPS localization**, and environmental sensing on ESP32.
-- Syncs parcel telemetry to **Firebase Realtime Database** for live movement tracking and event analytics.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/OceanBhatnagar/ARM-Cortex-M4-Round-Robin-Task-Scheduler">ARM Cortex-M4 Round-Robin Task Scheduler</a></h3>
+      <p><code>STM32F410RB</code> • <code>Bare-Metal C &amp; Inline ASM</code></p>
+      <ul>
+        <li>Custom preemptive kernel using <code>SysTick</code>, <code>PendSV</code>, and dual <code>MSP</code>/<code>PSP</code> stack pointers.</li>
+        <li>HAL timekeeping routed to <code>TIM6</code> for dedicated tick accounting and isolated per-task SRAM stacks.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/OceanBhatnagar/STM32-FreeRTOS-Based-Real-Time-Environmental-Monitoring-System-with-TFT-LCD-Dashboard">STM32 FreeRTOS Environmental Monitor</a></h3>
+      <p><code>STM32F410RB</code> • <code>FreeRTOS</code> • <code>ILI9488 320×480</code></p>
+      <ul>
+        <li>Integrates DHT11, BMP280, MQ135 &amp; RTC with mutex-synchronized custom I2C/SPI/GPIO BSP drivers.</li>
+        <li>Flicker-free ILI9488 TFT LCD dashboard with optimized partial UI redraws.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/OceanBhatnagar/STM32-IMU-Driven-Adaptive-Lighting-Controller">IMU-Driven Adaptive Lighting Controller</a></h3>
+      <p><code>STM32F410RB</code> • <code>FreeRTOS</code> • <code>MPU6050</code> • <code>Kalman</code></p>
+      <ul>
+        <li>Custom I2C driver + 1D Kalman filter validated live in STM32CubeMonitor.</li>
+        <li>FreeRTOS Task Notifications driving dual-channel TIM5 PWM brightness.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/OceanBhatnagar/STM32F4_PCB_DESIGN">STM32F4 Custom 4-Layer PCB Design</a></h3>
+      <p><code>Altium Designer</code> • <code>STM32F411CEU6</code> • <code>4-Layer</code></p>
+      <ul>
+        <li>Custom dev board with integrated MPU6050, BMP280, Micro-USB, and Tag-Connect SWD.</li>
+        <li>Pinout verified in STM32CubeIDE with schematic, layout, routing &amp; 3D checks.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/OceanBhatnagar/Real-Time-Human-Hand-Digital-Twin">Real-Time Human Hand Digital Twin</a></h3>
+      <p><code>ESP32</code> • <code>MQTT 50 Hz</code> • <code>MATLAB 15-DoF</code></p>
+      <ul>
+        <li>Streams 4 flex sensors + MPU6050 orientation over Wi-Fi/MQTT at 50 Hz.</li>
+        <li>Drives a 15-DoF <code>rigidBodyTree</code> model with 24 demonstrations across 8 gestures.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/OceanBhatnagar/THRUST_STAND_PCB_DESIGN">Thrust Stand Carrier PCB Design</a></h3>
+      <p><code>Altium Designer</code> • <code>ESP32-DEVKITC-32E</code></p>
+      <ul>
+        <li>Interfaces HX711, TCRT5000 RPM, ACS758 current, MAX6675 temp, ESC PWM, OLED &amp; microSD.</li>
+        <li>Integrated step-down power regulation to 3.3 V with signal conditioning headers.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/OceanBhatnagar/RealTime-Parcel-Tracking-System">IoT Real-Time Parcel Tracking System</a></h3>
+      <p><code>SIH 2024 Grand Finale</code> • <code>ESP32</code> • <code>RFID</code> • <code>GPS</code> • <code>Firebase</code></p>
+      <ul>
+        <li>Combines RFID tagging, GPS localization, and weather sensing for live parcel analytics with Firebase Realtime Database sync.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
