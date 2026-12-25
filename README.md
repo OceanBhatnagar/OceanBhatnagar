@@ -20,7 +20,7 @@
 [Engineering Map](#engineering-stack--architecture) •
 [Featured Projects](#featured-projects) •
 [Technical Stack](#technical-stack) •
-[All Repositories](#complete-project-index) •
+[All Repositories](#complete-project-index-20-repositories) •
 [Connect](#connect)
 
 </div>
@@ -36,6 +36,14 @@ I design and build **embedded systems from hardware to firmware** — custom PCB
 - **Hardware & PCB Design:** 2-layer and 4-layer boards in **Altium Designer**, tested with **oscilloscopes**, **logic analyzers**, and multimeters.
 - **IoT & Sensors:** **ESP32 / ESP-IDF** projects using **Wi-Fi, MQTT, BLE, RS485, Modbus, and GSM**, plus **Kalman filtering** and real-time dashboards.
 - **Background:** **Bachelor of Technology in Industrial Internet of Things**, with internship experience in **New Product Development** and **Research & Development**.
+
+---
+
+## Hardware & Project Showcase
+
+<div align="center">
+  <img src="assets/projects_collage.jpg" width="88%" alt="Embedded Systems, PCB Design, and Prototypes Showcase Collage (16 Projects)" />
+</div>
 
 ---
 
@@ -129,10 +137,10 @@ I design and build **embedded systems from hardware to firmware** — custom PCB
 
 ---
 
-## Complete Project Index
+## Complete Project Index (20 Repositories)
 
-<details>
-<summary><b>Bare-Metal STM32, RTOS & Low-Level Drivers (8 Projects)</b></summary>
+<details open>
+<summary><b>Bare-Metal STM32, RTOS &amp; Low-Level Drivers (8 Projects)</b></summary>
 <br/>
 
 | Repository | Focus |
@@ -149,7 +157,7 @@ I design and build **embedded systems from hardware to firmware** — custom PCB
 </details>
 
 <details>
-<summary><b>PCB Design & Hardware Engineering (3 Projects)</b></summary>
+<summary><b>PCB Design &amp; Hardware Engineering (3 Projects)</b></summary>
 <br/>
 
 | Repository | Focus |
@@ -161,7 +169,7 @@ I design and build **embedded systems from hardware to firmware** — custom PCB
 </details>
 
 <details>
-<summary><b>ESP32, IoT, Wearables & Sensor Fusion (4 Projects)</b></summary>
+<summary><b>ESP32, IoT, Wearables &amp; Sensor Fusion (4 Projects)</b></summary>
 <br/>
 
 | Repository | Focus |
@@ -174,7 +182,7 @@ I design and build **embedded systems from hardware to firmware** — custom PCB
 </details>
 
 <details>
-<summary><b>Robotics, Interlocks & Classic Embedded (5 Projects)</b></summary>
+<summary><b>Robotics, Interlocks &amp; Classic Embedded (5 Projects)</b></summary>
 <br/>
 
 | Repository | Focus |
