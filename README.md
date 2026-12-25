@@ -26,7 +26,7 @@
 
 <a id="profile-canvas"></a>
 <div align="center">
-  <img src="assets/profile_watermarked.svg" width="100%" alt="Ocean Bhatnagar — About Me, Hardware & Project Showcase, Engineering Stack & Architecture, Featured Projects, Technical Stack, Complete Project Index, and GitHub Activity over a single central animated 360-degree PCB microchip watermark" />
+  <img src="assets/profile_canvas_v2.svg" width="100%" alt="Ocean Bhatnagar — About Me, Hardware & Project Showcase, Engineering Stack & Architecture, Featured Projects, Technical Stack, Complete Project Index, and GitHub Activity over a single central animated 360-degree PCB microchip watermark" />
 </div>
 
 ---
