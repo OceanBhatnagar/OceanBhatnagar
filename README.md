@@ -17,7 +17,6 @@
 <br/>
 
 [About &amp; Showcase](#profile-canvas) •
-[Repositories](#quick-repository-links) •
 [Connect](#connect)
 
 </div>
@@ -26,22 +25,8 @@
 
 <a id="profile-canvas"></a>
 <div align="center">
-  <img src="assets/profile_canvas_v2.svg" width="100%" alt="Ocean Bhatnagar — About Me, Hardware & Project Showcase, Engineering Stack & Architecture, Featured Projects, Technical Stack, Complete Project Index, and GitHub Activity over a single central animated 360-degree PCB microchip watermark" />
+  <img src="assets/profile_canvas_v3.svg" width="100%" alt="Ocean Bhatnagar — About Me, Hardware & Project Showcase, Engineering Stack & Architecture, Featured Projects, Technical Stack, Complete Project Index, and GitHub Activity over a single central animated 360-degree PCB microchip watermark" />
 </div>
-
----
-
-<a id="quick-repository-links"></a>
-<details>
-<summary><b>Clickable Repository Links (20 Projects)</b></summary>
-<br/>
-
-- **Bare-Metal STM32, RTOS & Drivers:** [Round-Robin Scheduler](https://github.com/OceanBhatnagar/ARM-Cortex-M4-Round-Robin-Task-Scheduler) · [FreeRTOS Env Monitor](https://github.com/OceanBhatnagar/STM32-FreeRTOS-Based-Real-Time-Environmental-Monitoring-System-with-TFT-LCD-Dashboard) · [IMU Adaptive Lighting](https://github.com/OceanBhatnagar/STM32-IMU-Driven-Adaptive-Lighting-Controller) · [I2C RTC & LCD Driver](https://github.com/OceanBhatnagar/STM32-I2C-RTC-LCD-Interface-Device-Driver) · [SPI Master-Slave](https://github.com/OceanBhatnagar/STM32-MASTER-SLAVE-SPI-Communication) · [I2C Master-Slave](https://github.com/OceanBhatnagar/STM32-MASTER-SLAVE-I2C-COMMUNICATION) · [UART Master-Slave](https://github.com/OceanBhatnagar/STM32-MASTER-SLAVE-UART-COMMUNICATION) · [Keypad LED System](https://github.com/OceanBhatnagar/Keypad-Controlled-LED-Blink-System-using-STM32)
-- **PCB Design:** [STM32F4 4-Layer PCB](https://github.com/OceanBhatnagar/STM32F4_PCB_DESIGN) · [Thrust Stand Carrier PCB](https://github.com/OceanBhatnagar/THRUST_STAND_PCB_DESIGN) · [LM2596 Buck Converter PCB](https://github.com/OceanBhatnagar/LM2596-BUCK-CONVERTER-PCB-DESIGN)
-- **ESP32, IoT & Wearables:** [Hand Digital Twin](https://github.com/OceanBhatnagar/Real-Time-Human-Hand-Digital-Twin) · [Parcel Tracker (SIH 2024)](https://github.com/OceanBhatnagar/RealTime-Parcel-Tracking-System) · [Smart Sign Language Glove](https://github.com/OceanBhatnagar/SignLanguage_to_Text_Converter_Smart_Hand_Glove) · [ESP32 Tachometer](https://github.com/OceanBhatnagar/Tachometer)
-- **Robotics & Classic Embedded:** [WiFi RC Car](https://github.com/OceanBhatnagar/WIFI-Controlled-RC-Car) · [Alcohol Detection IoT](https://github.com/OceanBhatnagar/Alcohol-Detection-System-Using-IoT) · [Line Following Robot](https://github.com/OceanBhatnagar/Line-Following-Robot1) · [Gesture Digital Clock](https://github.com/OceanBhatnagar/Gesture-Controlled-Digital-Clock) · [Temperature Monitor](https://github.com/OceanBhatnagar/Temperature-Monitoring-System)
-
-</details>
 
 ---
 
