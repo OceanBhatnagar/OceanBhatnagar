@@ -23,23 +23,14 @@
 [All Repositories](#complete-project-index-20-repositories) •
 [Connect](#connect)
 
-<br/>
-
-<img src="assets/pcb_watermark.svg" width="100%" alt="Animated 360-Degree PCB Microchip Routing" />
-
 </div>
 
 ---
 
-## About Me
-
-I design and build **embedded systems from hardware to firmware** — custom PCBs, microcontroller code, sensor interfacing, and connected IoT projects.
-
-- **Firmware:** Bare-metal C and driver development on **STM32 (ARM Cortex-M4)**, including a custom task scheduler written from scratch.
-- **Real-Time Systems:** Multitasking apps with **FreeRTOS** for smooth sensor reading, display updates, and motor/LED control.
-- **Hardware & PCB Design:** 2-layer and 4-layer boards in **Altium Designer**, tested with **oscilloscopes**, **logic analyzers**, and multimeters.
-- **IoT & Sensors:** **ESP32 / ESP-IDF** projects using **Wi-Fi, MQTT, BLE, RS485, Modbus, and GSM**, plus **Kalman filtering** and real-time dashboards.
-- **Background:** **Bachelor of Technology in Industrial Internet of Things**, with internship experience in **New Product Development** and **Research & Development**.
+<a id="about-me"></a>
+<div align="center">
+  <img src="assets/hero_about_pcb.svg" width="100%" alt="About Me — Ocean Bhatnagar: Embedded systems from hardware to firmware, bare-metal STM32, FreeRTOS, Altium PCB design, ESP32/ESP-IDF, IoT, B.Tech in Industrial Internet of Things" />
+</div>
 
 ---
 
